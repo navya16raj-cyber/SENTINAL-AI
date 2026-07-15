@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sentinel-ai-backend
+    env: node
+    buildCommand: npm install --prefix server
+    startCommand: node server/server.js
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: GEMINI_API_KEY
+        sync: false
